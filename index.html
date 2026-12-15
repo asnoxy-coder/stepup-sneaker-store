@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="STEPUP catalog of sneakers and footwear.">
+  <meta name="theme-color" content="#0b0b10">
+  <title>STEPUP — Footwear Store</title>
+  <link rel="stylesheet" href="css/cart.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <link rel="stylesheet" href="css/heatwave.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="header">
+    <nav class="wrap navigation" aria-label="Main navigation">
+      <a class="wordmark" href="index.html" aria-label="STEPUP — home">STEP<span>UP</span><span class="wordmark-dot">.</span></a>
+      <div class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="#catalog">Catalog</a>
+      </div>
+      <div class="search">
+        <button id="searchBtn" type="button" aria-label="Open search" aria-expanded="false" aria-controls="searchInput">
+          <img src="images/icons/search.svg" alt="">
+        </button>
+        <input type="search" id="searchInput" placeholder="Search" aria-label="Search">
+      </div>
+      <a class="nav-cart" href="cart.html">Cart <span id="cart-count" class="cart-count" hidden>0</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="wrap home-hero">
+      <div class="hero-copy" data-enter>
+        <p class="eyebrow">STEPUP / Footwear Store</p>
+        <h1>The pair<br>for your stride<span class="title-dot">.</span></h1>
+        <p class="hero-description">Sneakers and shoes for every style.</p>
+        <a class="catalog-button hero-button" href="#catalog">Browse catalog <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-visual" data-enter>
+        <img src="images/1-Photoroom.png" alt="Red and white sneaker with black details">
+      </div>
+    </section>
+
+    <div class="wrap benefits" >
+      <div><img src="images/icons/truck.svg" alt=""><span>Free shipping</span></div>
+      <div><img src="images/icons/shield.svg" alt=""><span>Quality guarantee</span></div>
+      <div><img src="images/icons/refresh.svg" alt=""><span>30-day returns</span></div>
+    </div>
+
+    <section class="wrap catalog" id="catalog">
+      <div class="catalog-heading">
+        <div><p class="eyebrow">Choose your pair</p><h2>Catalog<span class="title-dot">.</span></h2></div>
+        <p>Sneakers and low-tops<br>for every day</p>
+      </div>
+      <div id="products" class="products-grid"></div>
+    </section>
+  </main>
+  <footer class="wrap page-footer"><span>STEPUP</span><span>Footwear for every day</span></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="js/heatwave.js"></script>
+  <script src="js/background.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/motion.js"></script>
+</body>
+</html>
