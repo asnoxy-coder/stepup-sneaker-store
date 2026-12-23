@@ -2,6 +2,8 @@
 
 A multi-page online sneaker store built with HTML, CSS and vanilla JavaScript.
 
+![STEPUP home page with the WebGL background](docs/preview.jpg)
+
 ## Features
 
 - **Catalog.** Product cards are rendered from a data file and show the price and stock status.
